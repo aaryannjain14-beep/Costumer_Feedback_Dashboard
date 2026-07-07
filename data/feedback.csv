@@ -1,0 +1,41 @@
+id,date,customer_name,product,rating,feedback,category
+1,2024-01-05,Alice Johnson,SmartWatch Pro,5,"Absolutely love this product! The battery life is incredible and the design is sleek and modern.",Electronics
+2,2024-01-07,Bob Smith,SmartWatch Pro,2,"Very disappointed. The screen cracked after just one week of normal use. Poor quality.",Electronics
+3,2024-01-09,Carol White,Wireless Earbuds,4,"Great sound quality and comfortable fit. Noise cancellation works well in most environments.",Electronics
+4,2024-01-10,David Brown,Coffee Maker X,1,"Terrible experience. The machine stopped working after the third use. Complete waste of money.",Appliances
+5,2024-01-12,Emma Davis,Coffee Maker X,5,"Best coffee maker I have ever owned. Makes perfect espresso every time. Highly recommend!",Appliances
+6,2024-01-14,Frank Miller,Laptop UltraBook,3,"Decent performance but the keyboard is a bit stiff. Battery could be better for the price.",Electronics
+7,2024-01-15,Grace Wilson,Wireless Earbuds,5,"Exceptional audio quality! These earbuds are worth every penny. Very happy with the purchase.",Electronics
+8,2024-01-17,Henry Moore,Smart Thermostat,4,"Works great and easy to set up. Already saving on energy bills. Minor app glitches occasionally.",Smart Home
+9,2024-01-18,Isla Taylor,Yoga Mat Pro,5,"Perfect thickness and grip. Makes my yoga sessions much more enjoyable. Love the color too!",Sports
+10,2024-01-20,James Anderson,Laptop UltraBook,2,"Overheats constantly during heavy tasks. Expected better performance for this price range.",Electronics
+11,2024-01-22,Karen Thomas,Smart Thermostat,5,"Game changer for home automation! Intuitive controls and the energy savings are real and noticeable.",Smart Home
+12,2024-01-23,Liam Jackson,Coffee Maker X,4,"Really good coffee maker. Quick brew time and easy to clean. Wish it had more cup size options.",Appliances
+13,2024-01-25,Mia White,Yoga Mat Pro,3,"Average quality. It started peeling at the edges after a month. Expected better durability overall.",Sports
+14,2024-01-27,Noah Harris,SmartWatch Pro,4,"Solid smartwatch with great features. GPS is accurate and the fitness tracking is comprehensive.",Electronics
+15,2024-01-29,Olivia Martin,Wireless Earbuds,1,"Stopped connecting to my phone after a week. Tried everything but they just do not work anymore.",Electronics
+16,2024-02-01,Paul Garcia,Laptop UltraBook,5,"Incredibly fast and lightweight. Perfect for travel and daily work. Best laptop I have used.",Electronics
+17,2024-02-03,Quinn Robinson,Smart Thermostat,2,"Installation was confusing and the customer support was unhelpful. Not worth the hassle.",Smart Home
+18,2024-02-05,Rachel Lewis,Yoga Mat Pro,5,"Outstanding quality! Non-slip surface and perfect cushioning. Will buy again for sure.",Sports
+19,2024-02-07,Sam Walker,SmartWatch Pro,3,"Good watch but not great. Some features do not work as advertised. App crashes sometimes.",Electronics
+20,2024-02-09,Tina Hall,Coffee Maker X,5,"Makes the most amazing coffee. My whole family loves it. Worth every cent paid for it.",Appliances
+21,2024-02-11,Uma Allen,Wireless Earbuds,4,"Impressive bass and clear mids. Comfortable for long sessions. Charging case is compact and handy.",Electronics
+22,2024-02-13,Victor Young,Laptop UltraBook,4,"Very good performance and great build quality. Display is stunning. Happy with this purchase.",Electronics
+23,2024-02-15,Wendy King,Smart Thermostat,5,"Fantastic product! Reduced our electricity bill significantly. Super easy to use every day.",Smart Home
+24,2024-02-17,Xander Scott,Yoga Mat Pro,2,"Very thin and slippery. Not suitable for intense workouts. Disappointed with the quality.",Sports
+25,2024-02-19,Yara Green,SmartWatch Pro,5,"Perfect smartwatch! Heart rate monitor is accurate and battery lasts two full days. Love it.",Electronics
+26,2024-02-21,Zoe Baker,Coffee Maker X,3,"Works fine but nothing special. Takes longer than expected to brew. Average product overall.",Appliances
+27,2024-02-23,Aaron Adams,Wireless Earbuds,5,"Absolutely brilliant! Crystal clear sound and they stay in place during workouts. Highly recommend.",Electronics
+28,2024-02-25,Bella Nelson,Laptop UltraBook,1,"Screen flickering issue from day one. Tech support could not fix it. Returning this product.",Electronics
+29,2024-02-27,Carlos Carter,Smart Thermostat,4,"Works well and the app is intuitive. Scheduling features are very useful and save time.",Smart Home
+30,2024-03-01,Diana Mitchell,Yoga Mat Pro,4,"Good quality mat with nice texture. Provides good support during practice. Recommended product.",Sports
+31,2024-03-03,Ethan Perez,SmartWatch Pro,1,"Terrible battery life. Barely lasts a day. Display is dim and hard to read in sunlight.",Electronics
+32,2024-03-05,Fiona Roberts,Coffee Maker X,4,"Excellent machine! Fast brewing and great coffee quality. Very happy with my decision to buy.",Appliances
+33,2024-03-07,George Turner,Wireless Earbuds,3,"Decent earbuds for the price. Sound is okay but not exceptional. Connection drops occasionally.",Electronics
+34,2024-03-09,Hannah Phillips,Laptop UltraBook,5,"Blazing fast performance. Silent operation even under load. Best laptop investment I have made.",Electronics
+35,2024-03-11,Ivan Campbell,Smart Thermostat,3,"Works but setup took longer than expected. Instructions could be clearer for non-tech users.",Smart Home
+36,2024-03-13,Julia Parker,Yoga Mat Pro,5,"Love this mat! Perfect for both yoga and pilates. The quality is outstanding and very durable.",Sports
+37,2024-03-15,Kevin Evans,SmartWatch Pro,4,"Great fitness tracker with accurate sensors. Sleep tracking is especially useful and detailed.",Electronics
+38,2024-03-17,Laura Edwards,Coffee Maker X,2,"Leaked water everywhere after the second use. Poor build quality and design. Very frustrating.",Appliances
+39,2024-03-19,Mike Collins,Wireless Earbuds,5,"Best earbuds I have ever used! Rich sound profile and incredibly comfortable for all-day wear.",Electronics
+40,2024-03-21,Nancy Stewart,Laptop UltraBook,3,"Okay laptop but fan noise is distracting during video calls. Performance is acceptable overall.",Electronics
